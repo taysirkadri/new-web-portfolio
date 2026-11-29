@@ -1,0 +1,102 @@
+@layer layout {
+  .page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: var(--spaceOuter);
+  }
+
+  .details {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    max-width: 480px;
+    width: 100%;
+  }
+
+  .title {
+    margin-bottom: var(--spaceM);
+    transition-property: opacity;
+    transition-timing-function: var(--bezierFastoutSlowin);
+    transition-duration: var(--durationXL);
+    transition-delay: 0.1s;
+    opacity: 0;
+
+    @media (--mediaUseMotion) {
+      transition-property: transform, opacity;
+      transform: translate3d(0, var(--spaceL), 0);
+    }
+
+    &[data-visible='true'] {
+      transform: none;
+      opacity: 1;
+    }
+  }
+
+  .subheading {
+    padding-bottom: var(--spaceL);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: color-mix(in lab, var(--text) 40%, transparent);
+    transition-property: opacity;
+    transition-timing-function: var(--bezierFastoutSlowin);
+    transition-duration: var(--durationXL);
+    transition-delay: 0.2s;
+    opacity: 0;
+
+    @media (--mediaUseMotion) {
+      transition-property: transform, opacity;
+      transform: translate3d(0, var(--spaceL), 0);
+    }
+
+    &[data-visible='true'] {
+      transform: none;
+      opacity: 1;
+    }
+  }
+
+  .description {
+    padding-bottom: var(--spaceL);
+    transition-property: opacity;
+    transition-timing-function: var(--bezierFastoutSlowin);
+    transition-duration: var(--durationXL);
+    transition-delay: 0.3s;
+    opacity: 0;
+
+    @media (--mediaUseMotion) {
+      transition-property: transform, opacity;
+      transform: translate3d(0, var(--spaceL), 0);
+    }
+
+    &[data-visible='true'] {
+      transform: none;
+      opacity: 1;
+    }
+  }
+
+  .button {
+    align-self: flex-start;
+    padding-left: var(--spaceXXS);
+    transition-property: opacity;
+    transition-timing-function: var(--bezierFastoutSlowin);
+    transition-duration: var(--durationXL);
+    transition-delay: var(--durationM);
+    opacity: 0;
+
+    @media (--mediaUseMotion) {
+      transition-property: transform, opacity;
+      transform: translate3d(0, var(--spaceL), 0);
+    }
+
+    &[data-visible='true'] {
+      transform: none;
+      opacity: 1;
+    }
+  }
+}

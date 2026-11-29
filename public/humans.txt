@@ -1,0 +1,10 @@
+PERSONAL PORTFOLIO
+
+Taysir Kadri
+AI Engineering student and full-stack developer
+
+Contact: at.kadri@ensta.edu.dz
+GitHub: github.com/taysirkadri
+LinkedIn: linkedin.com/in/kadri-taissir
+
+Built with React, Remix, Three.js, and Framer Motion.
